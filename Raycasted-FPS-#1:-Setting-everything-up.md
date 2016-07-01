@@ -1,6 +1,6 @@
 Here's the basic structure needed for a game:
 
-`
+```
 @include game.lua
 
 game = {
@@ -24,25 +24,25 @@ game = {
 }
 
 rungame(game)
-`
+```
 
 As you can see, it has an input manager list, maximum FPS and init, update and render functions, then it runs the game.
 
 Of course, though, that doesn't do anything. Let's start off by adding a level:
-`
+```
 local lvl = level.new()
 ...
-`
+```
 Now let's add a sprite and add it to the level:
-`
+```
 ...
 local sp = sprite.new()
 lvl:addObject(sp)
 ...
-`
+```
 
 Now, we just need to render those. Let's add a hi-res raycastcamera, initialize it and render our level with it:
-`
+```
 ...
 local cam = raycastcamera.new()
 ...
@@ -54,7 +54,7 @@ end,
 render = function(self)
   cam:render(lvl)
 end
-`
+```
 If we run that, we get...
 
 Uh oh, nothing. That's because the sprite doesn't have a texture!
