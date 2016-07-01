@@ -1,4 +1,3 @@
-# Cameras
 There are three types of cameras: camera2d, camera3d and raycastcamera. Each comes with its renderer, so you don't have to care about renderers.
 
 ## camera2d
