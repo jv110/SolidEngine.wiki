@@ -8,9 +8,11 @@ camera2d.new() - Returns a new camera2d object.
 
 ### Methods
 cam:viewport(x, y, width, height[, hires])
+
 Sets the camera viewport to the specified location. If hires is true, it will use teletext characters to fit more pixels in a smaller space (2x3 times larger).
 
 cam:setPosition(x, y) or (vec3) or (vec4)
+
 Sets the position of the camera to the specified location.
 
 cam:setRotation(x, y, z) or (vec3) or (vec4)
