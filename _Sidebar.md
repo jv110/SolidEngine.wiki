@@ -7,7 +7,7 @@
 
 # Documentation
 ## Graphics
-- [Camera] (https://github.com/jv110/SolidEngine/wiki/Camera]
+- [Camera] (https://github.com/jv110/SolidEngine/wiki/Camera)
 - [Texture] (https://github.com/jv110/SolidEngine/wiki/Texture)
 - [Mesh] (https://github.com/jv110/SolidEngine/wiki/Mesh)
 
