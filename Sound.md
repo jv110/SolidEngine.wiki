@@ -28,7 +28,9 @@ List of available notes, for use with sound:addNote and sound.playNote. Use as n
 
 NLF stands for Note List File. It follows this format:
 (In bytes)
+
 First byte: Notes per second
+
 The rest: Notes
 
 Notes are in number format * 100 (maximum \200). If number is from 201 and 206, will instead set the current instrument to that.
